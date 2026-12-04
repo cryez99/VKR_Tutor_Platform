@@ -39,7 +39,7 @@
 
 На диаграмме контейнеров (из ЛР №2) детализируется контейнер **API Application** (выделен цветом/рамкой на диаграмме).
 
-![Диаграмма контейнеров](./VKR_Tutor_Platform/blob/main/Lab2/docs/c4/02-containers.png)
+![Диаграмма контейнеров](./02-containers.png)
 
 Детализируемый контейнер: **API Application (Node.js / NestJS)**.
 
@@ -49,7 +49,7 @@
 
 Детализируем контейнер `API Application`. 
 
-![Диаграмма компонентов](./VKR_Tutor_Platform/blob/main/Lab2/docs/c4/03-components-api.png)
+![Диаграмма компонентов](./03-components-api.png)
 
 | № | Компонент | Роль | Функциональное требование | Файл с кодом |
 |---|---|---|---|---|
